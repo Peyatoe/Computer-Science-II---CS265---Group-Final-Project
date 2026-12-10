@@ -1,3 +1,4 @@
+package application;
 import java.util.Stack;
 
 public class RestockStack<T extends Restockable> {

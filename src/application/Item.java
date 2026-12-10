@@ -1,3 +1,4 @@
+package application;
 public abstract class Item implements Restockable{
   // Attributes
   protected int itemNumber;

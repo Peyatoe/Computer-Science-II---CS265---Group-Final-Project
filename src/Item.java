@@ -1,17 +1,23 @@
 public abstract class Item implements Restockable{
   // Attributes
   protected int itemNumber;
-  protected int Stock;
+  protected int stock;
   protected int maxUnits;
 
 
   // Behaviors
+  protected item(int pitemNumber, int pstock, int pmaxUnits) {
+    this.itemNumber = pitemNumber:
+    this.stock = pstock;
+    this.maxUnits = pmaxUnits;
+  }
+  
   public int getItemNumber(){
     return this.itemNumber;
   }
 
     public int getStock(){
-    return this.Stock;
+    return this.stock;
   }
 
     public int getMaxUnits(){
@@ -19,12 +25,12 @@ public abstract class Item implements Restockable{
   }
 
     public void Restock(){
-    Stock = maxUnits;
+    stock = maxUnits;
   }
   @Override
   public String toString(){
     return "itemNumber = " + itemNumber
-        + ", stock = " + Stock
+        + ", stock = " + stock
         + ", maxUnits = " + maxUnits + "}";
   }
 }

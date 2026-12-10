@@ -17,7 +17,6 @@ public class Main extends Application{
     public void start(Stage stage) throws Exception{
         loginPage = FXMLLoader.load(getClass().getResource("/application/Login.fxml"));
         mainPage = FXMLLoader.load(getClass().getResource("/application/Main.fxml"));
-        scene = new Scene(loginPage, Color.rgb(50, 0, 0));
 
         stage.setTitle("Inventory Tracker");
         stage.setResizable(false);

@@ -66,7 +66,10 @@
                 <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
               </rowConstraints>
             </GridPane>
-            <Button layoutX="722.0" layoutY="449.0" mnemonicParsing="false" onAction="#addItem" prefHeight="151.0" prefWidth="288.0" text="Button" />
+            <Button layoutX="722.0" layoutY="449.0" mnemonicParsing="false" onAction="#addItem" prefHeight="151.0" prefWidth="288.0" text="Add new item">
+               <font>
+                  <Font size="36.0" />
+               </font></Button>
       </children>
     </AnchorPane>
   </children>

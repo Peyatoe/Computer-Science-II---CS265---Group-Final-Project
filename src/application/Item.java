@@ -7,8 +7,8 @@ public abstract class Item implements Restockable{
 
 
   // Behaviors
-  protected item(int pitemNumber, int pstock, int pmaxUnits) {
-    this.itemNumber = pitemNumber:
+  protected Item(int pitemNumber, int pstock, int pmaxUnits) {
+    this.itemNumber = pitemNumber;
     this.stock = pstock;
     this.maxUnits = pmaxUnits;
   }

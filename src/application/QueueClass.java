@@ -1,0 +1,45 @@
+package application;
+import java.util.*;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class QueueClass<T extends Item> {
+    private final RestockStack<T> restockStack = new RestockStack<>();
+
+    String outputFile = "stockList.txt";
+    FileWriter writer = null;
+
+    private final Queue<T> items = new LinkedList<>();
+
+    public void enqueue(T item) {
+        items.offer(item);
+    }
+
+    public T dequeue() {
+        return items.poll();
+    }
+
+    public T peek() {
+        return items.peek();
+    }
+
+    public boolean isEmpty() {
+        return items.isEmpty();
+    }
+
+    public void processQueue() {
+        //calls getStock to check if stock value is anything other than 0
+        if (Objects.equals(items.peek().getStock(), Integer.valueOf(0))) {
+            try (FileWriter writer = new FileWriter("stockList.txt")) {
+                T item = dequeue();
+                writer.write(item.toString());
+            } catch (IOException e) {
+                System.out.println("An error occurred.");
+                e.printStackTrace();
+            }
+        } else {
+            T item = dequeue();
+            restockStack.push(item);
+        }
+    }
+}

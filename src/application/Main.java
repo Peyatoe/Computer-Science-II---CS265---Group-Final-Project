@@ -7,8 +7,6 @@ import javafx.scene.paint.Color;
 import javafx.stage.Stage;
 
 public class Main extends Application{
-    public static final Double WINDOW_WIDTH = 1000d;
-    public static final Double WINDOW_HEIGHT = 800d;
     static Scene scene;
     static Parent loginPage;
     static Parent mainPage;
@@ -20,7 +18,6 @@ public class Main extends Application{
         scene = new Scene(loginPage);
 
         stage.setTitle("Inventory Tracker");
-        stage.setResizable(false);
         stage.setScene(scene);
         stage.show();
     }

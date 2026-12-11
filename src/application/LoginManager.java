@@ -1,3 +1,5 @@
+package application;
+
 public class LoginManager {
 
     private final String correctPassword = "1234";

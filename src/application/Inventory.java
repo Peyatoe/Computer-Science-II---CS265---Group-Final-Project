@@ -13,15 +13,15 @@ public class Inventory {
         if (item == null) {
             throw new IllegalArgumentException("Item cannot be null.");
         }
-        if (findItem(item.getItemNum()) != null) {
-            throw new IllegalArgumentException("Item number already exists: " + item.getItemNum());
+        if (findItem(item.getItemNumber()) != null) {
+            throw new IllegalArgumentException("Item number already exists: " + item.getItemNumber());
         }
         inventory.add(item);
     }
 
     public Item findItem(int itemNumber) {
         for (Item it : inventory) {
-            if (it.getItemNum() == itemNumber) {
+            if (it.getItemNumber() == itemNumber) {
                 return it;
             }
         }

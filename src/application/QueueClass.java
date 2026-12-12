@@ -36,7 +36,7 @@ public class QueueClass<T extends Item> {
         } else {
             try (FileWriter writer = new FileWriter("stockList.txt")) {
                 T item = dequeue();
-                writer.write(item.toString());
+                writer.append(item.toString());
                 return "Proccessed!";
             } catch (IOException e) {
                 e.printStackTrace();

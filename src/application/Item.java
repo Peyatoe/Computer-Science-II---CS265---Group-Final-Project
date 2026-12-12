@@ -31,7 +31,7 @@ public abstract class Item implements Restockable{
   @Override
   public String toString(){
     return "Item Number: " + itemNumber
-        + "\nStock: " + stock
-        + "Max Units: " + maxUnits;
+        + "\nStock - " + stock
+        + "\nMax Units - " + maxUnits + "\n\n";
   }
 }

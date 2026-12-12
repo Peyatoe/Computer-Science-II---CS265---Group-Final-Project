@@ -24,6 +24,6 @@ public class Electronic extends Item {
     "Manufactuer - " + manufacturer + "\n" +
     "Item Number - " + itemNumber + "\n" +
     "Stock - " + stock + "\n" +
-    "Maximum Stock - " + maxUnits;
+    "Maximum Stock - " + maxUnits + "\n\n";
   }
 }

@@ -1,0 +1,7 @@
+book:
+Title - regtehd
+Author - tyneh
+Item Number - 12
+Stock - 0
+Maximum Stock - 99
+

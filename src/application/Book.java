@@ -24,6 +24,6 @@ public class Book extends Item {
     "Author - " + author + "\n" +
     "Item Number - " + itemNumber + "\n" +
     "Stock - " + stock + "\n" +
-    "Maximum Stock - " + maxUnits;
+    "Maximum Stock - " + maxUnits + "\n\n";
   }
 }

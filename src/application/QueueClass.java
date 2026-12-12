@@ -33,6 +33,7 @@ public class QueueClass<T extends Item> {
             try (FileWriter writer = new FileWriter("stockList.txt")) {
                 T item = dequeue();
                 writer.write(item.toString());
+                return "Proccessed!";
             } catch (IOException e) {
                 e.printStackTrace();
                 return "An error occurred.";
@@ -40,8 +41,7 @@ public class QueueClass<T extends Item> {
         } else {
             T item = dequeue();
             restockStack.push(item);
+            return "Dequeued and not proccessed?";
         }
-
-        return "Proccessed!";
     }
 }

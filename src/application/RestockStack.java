@@ -26,7 +26,7 @@ public class RestockStack<T extends Restockable> {
 
   public void restockRequest() {
     if (!items.isEmpty()) {
-      items.peek().Restock();
+      items.peek().restock();
       items.pop();
     }
   }

@@ -1,4 +1,7 @@
 package application;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -7,6 +10,8 @@ import java.nio.file.Path;
 public class LoginManager {
 
 private final String correctPassword;
+     public LoginManager() {
+        this("password.txt");
     
     public LoginManager(String fileName) {
         String loaded = null;

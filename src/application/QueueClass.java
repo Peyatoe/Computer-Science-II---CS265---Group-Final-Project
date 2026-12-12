@@ -30,6 +30,10 @@ public class QueueClass<T extends Item> {
     public String processQueue() {
         //calls getStock to check if stock value is anything other than 0
         if (Objects.equals(items.peek().getStock(), Integer.valueOf(0))) {
+            T item = dequeue();
+            restockStack.push(item);
+            return "Dequeued and not proccessed?";
+        } else {
             try (FileWriter writer = new FileWriter("stockList.txt")) {
                 T item = dequeue();
                 writer.write(item.toString());
@@ -38,10 +42,6 @@ public class QueueClass<T extends Item> {
                 e.printStackTrace();
                 return "An error occurred.";
             }
-        } else {
-            T item = dequeue();
-            restockStack.push(item);
-            return "Dequeued and not proccessed?";
         }
     }
 }

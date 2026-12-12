@@ -30,4 +30,12 @@ public class Main extends Application{
     public static void goToMainPage() {
         scene.setRoot(mainPage);
     }
+
+    public static Integer strToInt(String num) {
+        try {
+            return Integer.parseInt(num);
+        } catch (NumberFormatException e) {
+            return null;
+        }
+    }
 }

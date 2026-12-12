@@ -11,8 +11,8 @@ public class QueueClass<T extends Item> {
 
     private final Queue<T> items = new LinkedList<>();
 
-    public void enqueue(T item) {
-        items.offer(item);
+    public boolean enqueue(T item) {
+        return items.offer(item);
     }
 
     public T dequeue() {
@@ -27,19 +27,21 @@ public class QueueClass<T extends Item> {
         return items.isEmpty();
     }
 
-    public void processQueue() {
+    public String processQueue() {
         //calls getStock to check if stock value is anything other than 0
         if (Objects.equals(items.peek().getStock(), Integer.valueOf(0))) {
             try (FileWriter writer = new FileWriter("stockList.txt")) {
                 T item = dequeue();
                 writer.write(item.toString());
             } catch (IOException e) {
-                System.out.println("An error occurred.");
                 e.printStackTrace();
+                return "An error occurred.";
             }
         } else {
             T item = dequeue();
             restockStack.push(item);
         }
+
+        return "Proccessed!";
     }
 }

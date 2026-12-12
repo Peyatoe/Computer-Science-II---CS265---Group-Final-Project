@@ -57,7 +57,7 @@
                   <Font size="18.0" />
                </font>
             </Label>
-            <PasswordField fx:id="passwordField" layoutX="374.0" layoutY="301.0" prefHeight="50.0" prefWidth="298.0" promptText="Password">
+            <PasswordField fx:id="passwordField" layoutX="374.0" layoutY="301.0" onAction="#attemptLogin" prefHeight="50.0" prefWidth="298.0" promptText="Password">
                <font>
                   <Font size="24.0" />
                </font>

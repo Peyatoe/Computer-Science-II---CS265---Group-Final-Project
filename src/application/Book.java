@@ -19,6 +19,11 @@ public class Book extends Item {
 
   @Override
   public String toString() {
-    return super.toString() + ", author = " + author + ", title = " + title;
+    return "book:\n" + 
+    "Title - " + title + "\n" + 
+    "Author - " + author + "\n" +
+    "Item Number - " + itemNumber + "\n" +
+    "Stock - " + stock + "\n" +
+    "Maximum Stock - " + maxUnits;
   }
 }

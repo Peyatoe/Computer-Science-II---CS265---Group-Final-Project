@@ -19,6 +19,11 @@ public class Electronic extends Item {
 
   @Override
   public String toString() {
-    return super.toString() + ", productName = " + productName + ", manufacturer = " + manufacturer;
+    return "electronic:\n" + 
+    "Product - " + productName + "\n" + 
+    "Manufactuer - " + manufacturer + "\n" +
+    "Item Number - " + itemNumber + "\n" +
+    "Stock - " + stock + "\n" +
+    "Maximum Stock - " + maxUnits;
   }
 }

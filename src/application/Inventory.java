@@ -9,17 +9,22 @@ public class Inventory {
         inventory = new LinkedList<>();
     }
 
-    public void addItem(Item item) {
+    public String addItem(Item item) {
         if (item == null) {
-            throw new IllegalArgumentException("Item cannot be null.");
+            return "Item cannot be null.";
         }
         if (findItem(item.getItemNumber()) != null) {
-            throw new IllegalArgumentException("Item number already exists: " + item.getItemNumber());
+            return "Item number already exists: " + item.getItemNumber();
         }
         inventory.add(item);
+        return "Added " + item;
     }
 
-    public Item findItem(int itemNumber) {
+    public Item findItem(Integer itemNumber) {
+        if (itemNumber == null) {
+            return null;
+        }
+
         for (Item it : inventory) {
             if (it.getItemNumber() == itemNumber) {
                 return it;
@@ -28,7 +33,7 @@ public class Inventory {
         return null;
     }
 
-    public boolean removeItem(int itemNumber) {
+    public boolean removeItem(Integer itemNumber) {
         Item found = findItem(itemNumber);
         if (found == null) {
             return false;

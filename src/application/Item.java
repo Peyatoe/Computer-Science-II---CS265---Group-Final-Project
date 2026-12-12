@@ -25,13 +25,13 @@ public abstract class Item implements Restockable{
     return this.maxUnits;
   }
 
-    public void Restock(){
+    public void restock(){
     stock = maxUnits;
   }
   @Override
   public String toString(){
-    return "itemNumber = " + itemNumber
-        + ", stock = " + stock
-        + ", maxUnits = " + maxUnits + "}";
+    return "Item Number: " + itemNumber
+        + "\nStock: " + stock
+        + "Max Units: " + maxUnits;
   }
 }

@@ -4,23 +4,39 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.geometry.Bounds;
 import javafx.scene.control.Button;
+import javafx.scene.control.Label;
 import javafx.scene.layout.GridPane;
 
 public class MainController {
     @FXML
-    private GridPane inventoryGrid;
+    private Label resultLabel;
 
-    private int i = 0;
+    @FXML
+    private Button bookButton;
+    @FXML
+    private Button electronicButton;
+    @FXML
+    private Button restockButton;
+    @FXML
+    private Button proccessButton;
 
-    public void addItem(ActionEvent e) {
-        //Add item to inventory
-        int col = i % 5; // x
-        int row = i / 5; // y
+    public void onBookButton(ActionEvent e) {
+        //Add book to inventory
+        resultLabel.setText("Book added");
+    }
 
-        Button button = new Button();
-        button.setMaxSize(Double.MAX_VALUE, Double.MAX_VALUE);
-        inventoryGrid.add(button, col, row);
+    public void onElectronicButton(ActionEvent e) {
+        //Add electronic to inventory
+        resultLabel.setText("Electronic added");
+    }
 
-        i++;
+    public void onRestockButton(ActionEvent e) {
+        //Add a restock request to the stack
+        resultLabel.setText("Restocked");
+    }
+
+    public void onProccessButton(ActionEvent e) {
+        //Proccess the queue
+        resultLabel.setText("Proccessed");
     }
 }

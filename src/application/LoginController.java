@@ -16,7 +16,7 @@ public class LoginController {
     @FXML
     private Label statusLabel;
 
-    private final LoginManager manager = new LoginManager();
+    private final LoginManager manager = new LoginManager("");
     private int triesLeft = 4;
     private boolean locked = false;
 

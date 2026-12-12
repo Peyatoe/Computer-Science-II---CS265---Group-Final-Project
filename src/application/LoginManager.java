@@ -12,6 +12,7 @@ public class LoginManager {
 private final String correctPassword;
      public LoginManager() {
         this("password.txt");
+     }
     
     public LoginManager(String fileName) {
         String loaded = null;

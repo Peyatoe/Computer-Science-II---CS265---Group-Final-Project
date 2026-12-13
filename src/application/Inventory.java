@@ -1,16 +1,6 @@
 package application;
 import java.util.LinkedList;
 
-// Group members: Amanda Hou, [add other names here]
-
-import java.util.LinkedList;
-
-/**
- * Inventory (Stock management)
- * Business problem: staff need to add, find, remove, and count products.
- * Two products must not share the same item number.
- * Concepts used: Encapsulation, LinkedList ADT, Exception handling
- */
 public class Inventory {
 
     // The item list. private = outsiders cannot change it directly.

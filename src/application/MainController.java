@@ -64,7 +64,7 @@ public class MainController {
     public void onRestockButton(ActionEvent e) {
         //Add a restock request to the stack
         Item item = queue.callRestock();
-        System.out.println(item != null ? "Placed in queue and restocked " + item : "Couldn't restock because restock stack is empty...");
+        resultLabel.setText(item != null ? "Placed in queue and restocked " + item : "Couldn't restock because restock stack is empty...");
     }
 
     public void onProccessButton(ActionEvent e) {

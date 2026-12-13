@@ -34,9 +34,9 @@ public class QueueClass<T extends Item> {
             restockStack.push(item);
             return "Dequeued and not proccessed?";
         } else {
-            try (FileWriter writer = new FileWriter("stockList.txt")) {
+            try (FileWriter writer = new FileWriter("stockList.txt", true)) {
                 T item = dequeue();
-                writer.append(item.toString());
+                writer.write(item.toString());
                 return "Proccessed!";
             } catch (IOException e) {
                 e.printStackTrace();

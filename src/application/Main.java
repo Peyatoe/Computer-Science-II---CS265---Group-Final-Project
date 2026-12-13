@@ -12,7 +12,12 @@ public class Main extends Application{
 
     @Override
     public void start(Stage stage) throws Exception{
-        loginPage = FXMLLoader.load(getClass().getResource("/application/Login.fxml"));
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/application/Login.fxml"));
+        loginPage = loader.load();
+
+        LoginController loginController = loader.getController();
+        loginController.setGoToMainPage(() -> this.goToMainPage());
+
         mainPage = FXMLLoader.load(getClass().getResource("/application/Main.fxml"));
         scene = new Scene(loginPage);
 
@@ -27,7 +32,7 @@ public class Main extends Application{
         launch(args);
     }
 
-    public static void goToMainPage() {
+    public void goToMainPage() {
         scene.setRoot(mainPage);
     }
 

@@ -65,6 +65,7 @@ public class MainController {
         //Add a restock request to the stack
         Integer id = getFieldInfo().id;
         Item item = inventory.findItem(id);
+        queue.
         item.restock();
         if (inventory.removeItem(id) && queue.enqueue(item)) {
             resultLabel.setText("Restocked and added to queue " + item);

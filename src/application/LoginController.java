@@ -13,16 +13,22 @@ public class LoginController {
     @FXML
     private Label statusLabel;
 
+    private Runnable goToMainPage;
     private final LoginManager manager = new LoginManager();
     private int triesLeft = 4;
     private boolean locked = false;
+
+    public void setGoToMainPage(Runnable goToMainPage) {
+        this.goToMainPage = goToMainPage;
+    }
 
     public void attemptLogin(ActionEvent e) {
         if (locked) {
             statusLabel.setText("Locked. Please contact the administrator.");
             return;
-        }
+        }   
 
+        
         String input = passwordField.getText();
 
         if (input.isEmpty()) {
@@ -31,7 +37,9 @@ public class LoginController {
         }
 
         if (usernameField.getCharacters().toString().equals("Admin") && manager.checkPassword(input)) {
-            Main.goToMainPage();
+            if (goToMainPage != null) {
+                goToMainPage.run();
+            }
             return;
         }
 

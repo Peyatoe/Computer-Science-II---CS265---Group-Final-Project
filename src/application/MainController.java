@@ -34,7 +34,7 @@ public class MainController {
 
 
     private final Inventory inventory = new Inventory();
-    private final QueueClass queue = new QueueClass<>();
+    private final QueueClass<Item> queue = new QueueClass<>();
 
     record Info(String name, String creator, Integer id, Integer stock, Integer max) {} //Allows for a list of 2 strings and 3 ints
     public Info getFieldInfo() {

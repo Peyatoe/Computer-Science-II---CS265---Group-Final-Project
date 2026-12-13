@@ -24,10 +24,12 @@ public class RestockStack<T extends Restockable> {
     return items.size();
   }
 
-  public void restockRequest() {
+  public T restockRequest() {
     if (!items.isEmpty()) {
       items.peek().restock();
-      items.pop();
+      return items.pop();
+    } else {
+      return null;
     }
   }
 }

@@ -27,14 +27,8 @@ public class QueueClass<T extends Item> {
         return items.isEmpty();
     }
 
-    public boolean callRestock() {
-        T item = restockStack.restockRequest();
-        if (item == null) {
-            return false;
-        } else {
-            enqueue(item);
-            return true;
-        }
+    public Item callRestock() {
+        return restockStack.restockRequest();
     }
 
     public String processQueue() {

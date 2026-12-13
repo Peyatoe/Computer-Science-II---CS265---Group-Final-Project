@@ -33,6 +33,12 @@ public class QueueClass<T extends Item> {
         return item;
     }
 
+    public void printQueue(Queue<?> queue) {
+        for (Object item : queue) {
+            System.out.println(item);
+        }
+    }
+
     public String processQueue() {
         //calls getStock to check if stock value is anything other than 0
         if (Objects.equals(items.peek().getStock(), Integer.valueOf(0))) {

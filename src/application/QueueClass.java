@@ -38,12 +38,12 @@ public class QueueClass<T extends Item> {
         if (Objects.equals(items.peek().getStock(), Integer.valueOf(0))) {
             T item = dequeue();
             restockStack.push(item);
-            return "Dequeued and not proccessed?";
+            return "Sent to restock stack and dequeued " + item;
         } else {
             try (FileWriter writer = new FileWriter("stockList.txt", true)) {
                 T item = dequeue();
                 writer.write(item.toString());
-                return "Proccessed!";
+                return "Proccessed and wrote to stockList.txt " + item;
             } catch (IOException e) {
                 e.printStackTrace();
                 return "An error occurred.";

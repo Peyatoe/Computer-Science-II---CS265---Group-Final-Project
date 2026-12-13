@@ -1,0 +1,7 @@
+book:
+Title - Mine
+Author - Them
+Item Number - 303
+Stock - 99
+Maximum Stock - 99
+

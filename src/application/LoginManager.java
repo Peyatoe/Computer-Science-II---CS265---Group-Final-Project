@@ -4,6 +4,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class LoginManager {
+    private String correctPassword;
 // Step 1: Store the correct password.
     //   private = other classes cannot see or reach it (encapsulation).
      public LoginManager() {

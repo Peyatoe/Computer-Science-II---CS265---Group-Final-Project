@@ -4,13 +4,16 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class LoginManager {
-
-private final String correctPassword;
+// Step 1: Store the correct password.
+    //   private = other classes cannot see or reach it (encapsulation).
      public LoginManager() {
         this("password.txt");
      }
     
     public LoginManager(String fileName) {
+         //   Users sometimes type a space by mistake, like " 1234" or "1234 ".
+        //   trim() removes spaces at the start and end, so the correct
+        //   password is not rejected because of a small typing mistake.
         String loaded = null;
         try {
             loaded = Files.readString(Path.of(fileName)).trim();

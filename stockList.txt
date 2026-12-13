@@ -1,7 +1,21 @@
 book:
-Title - Mine
-Author - Them
-Item Number - 303
+Title - Charlie and the Chocolate Factory
+Author - Roald Dahl
+Item Number - 107
 Stock - 99
+Maximum Stock - 99
+
+book:
+Title - How to kill a mocking bird
+Author - John
+Item Number - 205
+Stock - 27
+Maximum Stock - 50
+
+electronic:
+Product - IPhone 18
+Manufactuer - Apple
+Item Number - 908
+Stock - 57
 Maximum Stock - 99
 

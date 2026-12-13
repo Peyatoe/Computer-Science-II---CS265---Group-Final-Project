@@ -1,6 +1,13 @@
+## Inventory Tracker
+
+Writes inventory to stockList.txt unless stock is zero which it will then restock it instead.
+
 ## Getting Started
 
 Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+
+## Prerequisites
+* **Java Development Kit (JDK):** Version 27
 
 ## Folder Structure
 
@@ -8,6 +15,7 @@ The workspace contains two folders by default, where:
 
 - `src`: the folder to maintain sources
 - `lib`: the folder to maintain dependencies
+- `bin`: 
 
 Meanwhile, the compiled output files will be generated in the `bin` folder by default.
 

@@ -28,7 +28,9 @@ public class QueueClass<T extends Item> {
     }
 
     public Item callRestock() {
-        return restockStack.restockRequest();
+        T item = restockStack.restockRequest();
+        enqueue(item);
+        return item;
     }
 
     public String processQueue() {

@@ -33,3 +33,17 @@ Item Number - 13
 Stock - 3
 Maximum Stock - 3
 
+book:
+Title - The Witches
+Author - Roald Dahl
+Item Number - 456
+Stock - 78
+Maximum Stock - 99
+
+electronic:
+Product - IPhone
+Manufactuer - Apple
+Item Number - 5
+Stock - 9
+Maximum Stock - 9
+

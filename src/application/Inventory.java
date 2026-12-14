@@ -19,8 +19,8 @@ public class Inventory {
             throw new IllegalArgumentException("Item cannot be null.");
         }
         // Check 2: the item number cannot already exist.
-        if (findItem(item.getItemNum()) != null) {
-            throw new IllegalArgumentException("Item number already exists: " + item.getItemNum());
+        if (findItem(item.getItemNumber()) != null) {
+            throw new IllegalArgumentException("Item number already exists: " + item.getItemNumber());
         }
         // Both checks passed: add the item to the stock.
         inventory.add(item);
@@ -30,7 +30,7 @@ public class Inventory {
     // Returns the matching item, or null if not found.
     public Item findItem(int itemNumber) {
         for (Item it : inventory) {
-            if (it.getItemNum() == itemNumber) {
+            if (it.getItemNumber() == itemNumber) {
                 return it;
             }
         }

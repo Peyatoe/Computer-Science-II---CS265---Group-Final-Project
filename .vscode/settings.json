@@ -2,6 +2,16 @@
     "java.project.sourcePaths": ["src"],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "lib/**/*.jar"
+        "lib/javafxsdk/lib/javafx.base.jar",
+        "lib/javafxsdk/lib/javafx.controls.jar",
+        "lib/javafxsdk/lib/javafx.fxml.jar",
+        "lib/javafxsdk/lib/javafx.graphics.jar",
+        "lib/javafxsdk/lib/javafx.media.jar",
+        "lib/javafxsdk/lib/javafx.swing.jar",
+        "lib/javafxsdk/lib/javafx.web.jar",
+        "lib/javafxsdk/lib/javafx-swt.jar",
+        "lib/javafxsdk/lib/jdk.jsobject.jar",
+        "lib/javafxsdk/lib/jfx.incubator.input.jar",
+        "lib/javafxsdk/lib/jfx.incubator.richtext.jar"
     ]
 }

@@ -9,22 +9,7 @@
             "name": "Main",
             "request": "launch",
             "mainClass": "application.Main",
-            "vmArgs": "--module-path \"lib\" --add-modules javafx.controls,javafx.fxml",
-            "projectName": "Computer Science II - CS265 - Group Final Project_61273995"
-        },
-        {
-            "type": "java",
-            "name": "Current File",
-            "request": "launch",
-            "mainClass": "${file}",
-            "vmArgs": "--module-path \"lib\" --add-modules javafx.controls,javafx.fxml"
-        },
-        {
-            "type": "java",
-            "name": "App",
-            "request": "launch",
-            "mainClass": "App",
-            "projectName": "Computer Science II - CS265 - Group Final Project_61273995"
+            "vmArgs": "--module-path \"lib/javafxsdk/lib\" --add-modules javafx.controls,javafx.fxml"
         }
     ]
 }

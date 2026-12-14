@@ -19,3 +19,17 @@ Item Number - 908
 Stock - 57
 Maximum Stock - 99
 
+book:
+Title - Bookk
+Author - Author
+Item Number - 12
+Stock - 1
+Maximum Stock - 3
+
+book:
+Title - Bookk
+Author - Author
+Item Number - 13
+Stock - 3
+Maximum Stock - 3
+

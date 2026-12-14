@@ -13,7 +13,7 @@ public class Inventory {
     }
 
     // addItem: adds a new item after two checks.
-    public void addItem(Item item) {
+    public Item addItem(Item item) {
         // Check 1: the item cannot be null.
         if (item == null) {
             throw new IllegalArgumentException("Item cannot be null.");
@@ -24,6 +24,7 @@ public class Inventory {
         }
         // Both checks passed: add the item to the stock.
         inventory.add(item);
+        return item;
     }
 
     // findItem: looks at each item one by one.
